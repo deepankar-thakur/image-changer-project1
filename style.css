@@ -1,0 +1,27 @@
+body {
+  background-color: rgb(230, 192, 28);
+  color: white;
+  text-align: center;
+}
+h1 {
+  color: rgb(121, 10, 10);
+  padding: 10px;
+  border-radius: 10px;
+}
+.image_cantainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.image_cantainer img {
+  height: 450px;
+  border: 2px solid rgb(70, 112, 228);
+  border-radius: 10px;
+}
+.image_cantainer h2 {
+  background-color: aqua;
+  color: black;
+  padding: 10px;
+  border-radius: 10px;
+}
